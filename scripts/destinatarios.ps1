@@ -69,12 +69,6 @@ function Get-Destinatarios([string]$Ruta = 'C:\Users\Usuario\Downloads\7. DOC. R
         if ($c) { Anadir $p.EMAIL $c }
         elseif ($p.'COMUNIDAD AUTÓNOMA') { $avisos += "PERSONAS fila $($p._fila): comunidad autónoma «$($p.'COMUNIDAD AUTÓNOMA')» no reconocida" }
     }
-    # CONTACTOS SIO: solo las que tienen una provincia de España
-    foreach ($p in @(Leer-Xlsx $Ruta 'CONTACTOS SIO')) {
-        if (-not $p.EMAIL) { continue }
-        if ($p.'PAÍS' -and $p.'PAÍS' -ne 'España') { continue }
-        $c = Normal-CCAA '' $p.PROVINCIA
-        if ($c) { Anadir $p.EMAIL $c }
-    }
+    # La hoja CONTACTOS SIO se eliminó el 2026-11-23: todas las familias del SIO están ya en PERSONAS.
     return @{ ccaa = $porCCAA; avisos = $avisos }
 }
