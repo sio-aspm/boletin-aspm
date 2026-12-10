@@ -1,0 +1,91 @@
+{
+  "edicion": "2026-12-10",
+  "resumen": "Hoy no hay nada que te afecte directamente. Lo más útil para ASPM: el Estado publica el reparto del 0,7 % del IRPF (tramo autonómico) de 2026, del que salen las convocatorias de cada comunidad, y el Distrito de Tetuán y Castilla-La Mancha abren subvenciones a entidades (ambas hasta el 4 de enero de 2027 según cálculo, aunque exigen estar domiciliada en Tetuán o inscrita en Castilla-La Mancha). El BOR (La Rioja) no se ha podido descargar.",
+  "afecta": [],
+  "conviene": [
+    {
+      "id": "BOE-1210-62",
+      "titular": "El Estado reparte entre las comunidades el 0,7 % del IRPF social de 2026",
+      "por_que": "Acuerdo del Consejo Territorial que fija cuánto dinero del tramo autonómico del IRPF recibe cada comunidad para programas de interés general. Las convocatorias para entidades las hará después cada comunidad: conviene estar atenta a la de Madrid. Exige a las entidades al menos dos años de constitución.",
+      "plazo": ""
+    },
+    {
+      "id": "BOCM-1210-45",
+      "titular": "El Distrito de Tetuán (Madrid) convoca subvenciones de fomento del asociacionismo para 2027",
+      "por_que": "100.000 € para proyectos (hasta 3.000 € por entidad) y gastos de sede de asociaciones con domicilio social en Tetuán e inscritas en el Censo Municipal de Entidades. Solo serviría a ASPM si cumple ese requisito de domicilio. Plazo de 15 días hábiles desde el 11 de diciembre; el cálculo da el 4 de enero, a confirmar.",
+      "plazo": "hasta el 4 de enero de 2027"
+    },
+    {
+      "id": "DOCM-1210-16",
+      "titular": "Castilla-La Mancha convoca 11,7 millones para proyectos de inclusión social en 2027 y 2028",
+      "por_que": "Subvenciones a entidades del tercer sector para proyectos contra el riesgo o la exclusión social (incluye centros ocupacionales), de ámbito provincial o regional en Castilla-La Mancha. Exige inscripción en el Registro de Servicios Sociales de Castilla-La Mancha, así que ASPM no podría pedirla tal como está. Plazo de 15 días desde el 11 de diciembre; el cálculo da el 4 de enero, a confirmar.",
+      "plazo": "hasta el 4 de enero de 2027"
+    },
+    {
+      "id": "DOG-1210-36",
+      "titular": "Lugo busca entidad para gestionar su servicio municipal de atención temprana por concierto social",
+      "por_que": "El Ayuntamiento abre el procedimiento para que entidades se presenten a gestionar el servicio de atención temprana (un mes desde el 11 de diciembre). No es para familias, pero indica que el servicio sigue en marcha para familias de Lugo con menores de 0 a 6 años.",
+      "plazo": ""
+    },
+    {
+      "id": "BOC-CANARIAS-1210-18",
+      "titular": "Canarias amplía el dinero para las unidades de apoyo de los centros especiales de empleo",
+      "por_que": "Más crédito para la convocatoria 2026 que financia a los profesionales de apoyo de los trabajadores con discapacidad en centros especiales de empleo. Solo informativo.",
+      "plazo": ""
+    },
+    {
+      "id": "BOJA-1210-1",
+      "titular": "Andalucía abre el trámite de conciertos educativos para el curso 2027-2028, incluida la educación especial",
+      "por_que": "Los colegios concertados, también los de educación especial, deben pedir ahora el acceso, la renovación o la modificación de su concierto. Lo tramitan los centros, no las familias. Solo informativo.",
+      "plazo": ""
+    },
+    {
+      "id": "BORM-1210-33",
+      "titular": "Murcia concede subvenciones para la inclusión laboral de personas con trastorno mental grave",
+      "por_que": "Resolución de concesión del Servicio Murciano de Salud a entidades del programa Eurovida Salud Mental, cofinanciado por el FSE+. Referencia de financiación del tercer sector, solo informativa.",
+      "plazo": ""
+    },
+    {
+      "id": "BORM-1210-8",
+      "titular": "Murcia regula las subvenciones a ayuntamientos del Plan Corresponsables",
+      "por_que": "Dinero para que los ayuntamientos ofrezcan servicios de cuidado y conciliación a familias con hijos pequeños. Puede servir a familias de la Región de Murcia; habrá que mirar la oferta de cada ayuntamiento.",
+      "plazo": ""
+    },
+    {
+      "id": "BON-1210-28",
+      "titular": "Ablitas (Navarra) prepara una rebaja de la contribución para familias numerosas y monoparentales",
+      "por_que": "Aprobación inicial de una ordenanza municipal con bonificación en el impuesto de contribución territorial. Solo afecta a familias empadronadas en Ablitas.",
+      "plazo": ""
+    },
+    {
+      "id": "DOCM-1210-2",
+      "titular": "Castilla-La Mancha aprueba su ley de medidas tributarias y administrativas",
+      "por_que": "Ley de acompañamiento que puede tocar tasas, deducciones o trámites. No se ha podido comprobar si incluye medidas de discapacidad, dependencia o familia numerosa: conviene revisarla si hay familias en Castilla-La Mancha con trámites pendientes.",
+      "plazo": ""
+    },
+    {
+      "id": "DOGC-1210-6",
+      "titular": "Cataluña convoca para 2027 ayudas para hacer más accesibles las bibliotecas públicas",
+      "por_que": "Convocatoria anticipada para ayuntamientos y bibliotecas, no para ASPM ni para las familias. Solo informativo sobre accesibilidad.",
+      "plazo": ""
+    }
+  ],
+  "noticias": [],
+  "omitir_titulo": [
+    "BOA-1210-12", "BOA-1210-13", "BOA-1210-29",
+    "BOE-1210-2", "BOE-1210-3", "BOE-1210-4", "BOE-1210-5", "BOE-1210-6", "BOE-1210-8", "BOE-1210-9", "BOE-1210-10", "BOE-1210-11", "BOE-1210-13",
+    "BOE-1210-176", "BOE-1210-177", "BOE-1210-178", "BOE-1210-179",
+    "BOIB-1210-32", "BOIB-1210-33",
+    "BOJA-1210-21", "BOJA-1210-23", "BOJA-1210-24", "BOJA-1210-25", "BOJA-1210-36",
+    "BOJA-1210-63", "BOJA-1210-64", "BOJA-1210-65", "BOJA-1210-66", "BOJA-1210-67", "BOJA-1210-68", "BOJA-1210-69", "BOJA-1210-70", "BOJA-1210-71", "BOJA-1210-72", "BOJA-1210-73",
+    "BOJA-1210-75", "BOJA-1210-76", "BOJA-1210-81", "BOJA-1210-82",
+    "BON-1210-6", "BON-1210-7", "BON-1210-25",
+    "BOPA-1210-1", "BOPA-1210-2", "BOPA-1210-5", "BOPA-1210-7", "BOPA-1210-14", "BOPA-1210-36", "BOPA-1210-47", "BOPA-1210-56", "BOPA-1210-57", "BOPA-1210-59",
+    "BOPV-1210-18", "BOPV-1210-19", "BOPV-1210-20", "BOPV-1210-21", "BOPV-1210-22",
+    "BORM-1210-7",
+    "DOCM-1210-4", "DOCM-1210-6", "DOCM-1210-9", "DOCM-1210-10", "DOCM-1210-11", "DOCM-1210-12", "DOCM-1210-14", "DOCM-1210-17", "DOCM-1210-18", "DOCM-1210-19", "DOCM-1210-20", "DOCM-1210-21", "DOCM-1210-22", "DOCM-1210-23", "DOCM-1210-24", "DOCM-1210-25", "DOCM-1210-26", "DOCM-1210-27", "DOCM-1210-28", "DOCM-1210-29", "DOCM-1210-30", "DOCM-1210-31", "DOCM-1210-32", "DOCM-1210-33", "DOCM-1210-34", "DOCM-1210-35", "DOCM-1210-36", "DOCM-1210-37", "DOCM-1210-38",
+    "DOE-1210-20", "DOE-1210-21", "DOE-1210-22", "DOE-1210-23", "DOE-1210-24",
+    "DOG-1210-10", "DOG-1210-11", "DOG-1210-12", "DOG-1210-13", "DOG-1210-14", "DOG-1210-15", "DOG-1210-21", "DOG-1210-24", "DOG-1210-27", "DOG-1210-28", "DOG-1210-31", "DOG-1210-32", "DOG-1210-33", "DOG-1210-38", "DOG-1210-39",
+    "DOGC-1210-19"
+  ]
+}
