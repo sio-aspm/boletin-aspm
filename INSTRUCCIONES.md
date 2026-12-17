@@ -73,6 +73,10 @@ elemento, con el nombre tal cual de esta lista: Andalucía, Aragón, Asturias, C
 Castilla-La Mancha, Castilla y León, Cataluña, Ceuta, Comunidad Valenciana, Extremadura, Galicia,
 Illes Balears, La Rioja, Madrid, Melilla, Murcia, Navarra, País Vasco.
 
+**Ficha para la web (añadido):** si el elemento es una ayuda que piden las familias y está en plazo o a
+punto de abrirse, añade además el campo `"ficha"`. Sigue `fichas-web.md` (léelo entero). No cambia nada
+de la newsletter ni de las noticias. No entres en WordPress ni publiques nada en la web de ASPM.
+
 ## 5. Publicar
 
 ```powershell
@@ -89,5 +93,6 @@ generado: dilo en el resumen final.
 Muy breve, para leerlo en segundos:
 - Nº en bloque 1 y sus titulares (con plazo si lo hay).
 - Nº en bloque 2 y nº de descartados.
+- Fichas para la web: cuántas hay preparadas y cuáles (o «ninguna»).
 - Fuentes con error, si las hay.
 - Enlace: https://sio-aspm.github.io/boletin-aspm/
