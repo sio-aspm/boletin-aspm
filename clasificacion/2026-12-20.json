@@ -1,0 +1,31 @@
+{
+  "edicion": "2026-12-20",
+  "resumen": "Hoy no hay nada que te afecte directamente: es domingo y ningún boletín ha publicado disposiciones (BOCYL, BOR y DOE han dado error, probablemente por no tener edición). Solo hay dos noticias del sector: el informe de Autismo España sobre accesibilidad cognitiva en webs y apps, y el encuentro anual de FEDER con sus líneas para los próximos años.",
+  "afecta": [],
+  "conviene": [],
+  "noticias": [
+    {
+      "titulo": "Accesibilidad cognitiva en entornos digitales",
+      "fuente": "Autismo España",
+      "fecha": "17 de diciembre de 2026",
+      "url": "https://autismo.org.es/actualidad/noticias/accesibilidad-cognitiva-digital/",
+      "resumen": "Informe sobre la normativa de accesibilidad cognitiva en webs y apps, con recomendaciones: textos sencillos, apoyos visuales, menos distracciones, menús cortos y avisos claros en los formularios. Útil para revisar la web de ASPM y para argumentar en proyectos de SAAC y accesibilidad.",
+      "correo": {
+        "asunto": "Accesibilidad cognitiva - Webs y apps más fáciles de entender",
+        "cuerpo": "Buenos días familia 😊\n\nOs comparto esta noticia sobre un informe de Autismo España.\n\nExplica cómo deberían ser las páginas web y las aplicaciones para que sean fáciles de entender para todas las personas, también para las personas con autismo o con discapacidad intelectual: textos sencillos, imágenes y vídeos de apoyo, menos anuncios y distracciones, y menús claros. Las administraciones públicas están obligadas a cumplir estas normas de accesibilidad.\n\nMás información: https://autismo.org.es/actualidad/noticias/accesibilidad-cognitiva-digital/\n\nSi tenéis dudas, por favor decídmelo y lo comentamos sin problema.\n\nMuchas gracias.\nUn saludo,"
+      }
+    },
+    {
+      "titulo": "Seguimos caminando juntos: FEDER se reúne para construir el futuro de nuestro movimiento asociativo",
+      "fuente": "FEDER",
+      "fecha": "17 de diciembre de 2026",
+      "url": "https://www.enfermedades-raras.org/actualidad/noticias/seguimos-caminando-juntos-feder-se-reune-para-construir-el-futuro-de-nuestro-movimiento-asociativo",
+      "resumen": "FEDER reunió a su Patronato y Junta Directiva y aprobó las líneas de trabajo de los próximos años dentro de su Plan Estratégico 2026-2030. Repasa los avances de 2026: la Ley de Cribado Neonatal y la actualización de la Estrategia en Enfermedades Raras. Contexto útil como entidad federada.",
+      "correo": {
+        "asunto": "Enfermedades raras - Balance y planes de FEDER",
+        "cuerpo": "Buenos días familia 😊\n\nOs comparto esta noticia sobre FEDER, la Federación Española de Enfermedades Raras.\n\nFEDER se ha reunido para decidir en qué va a trabajar los próximos años. También repasa lo conseguido en 2026, como la Ley de Cribado Neonatal y la actualización de la Estrategia en Enfermedades Raras, dos avances importantes para el diagnóstico y la atención de las familias.\n\nMás información: https://www.enfermedades-raras.org/actualidad/noticias/seguimos-caminando-juntos-feder-se-reune-para-construir-el-futuro-de-nuestro-movimiento-asociativo\n\nSi tenéis dudas, por favor decídmelo y lo comentamos sin problema.\n\nMuchas gracias.\nUn saludo,"
+      }
+    }
+  ],
+  "omitir_titulo": []
+}
